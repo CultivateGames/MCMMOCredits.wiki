@@ -1,4 +1,5 @@
 Refer to the following table for command information.
+
 ```<> = required argument, [] = optional argument, Command Alias: /mcmmocredits```
 | Command | Permission | Description |
 | --- | --- | --- |
