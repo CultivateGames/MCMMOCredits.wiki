@@ -13,5 +13,5 @@ Refer to the following table for command information.
 | ```/credits menu config``` | mcmmocredits.menu.config | Allows user to open the Configuration Menu. |
 | ```/credits menu redeem``` | mcmmocredits.menu.redeem | Allows user to open the Redeem Menu. |
 | ```/credits reload``` | mcmmocredits.admin.reload | Reloads the configuration files with any changes applied. |
-### Silence Command Flag
+# Silence Command Flag
 Adding ```--s``` to the end of a command will make it silent where eligible, meaning only the sender of the command will receive feedback from execution. The recipient/target of the command will not see any messaging when this flag is used. It requires no additional permission.
