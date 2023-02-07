@@ -15,5 +15,5 @@ settings:
     ssl: true
 ```
 
-### Adding Database Types
+# Adding Database Types
 PRs are welcome for additional database types. You can refer to the DAOProvider and UserDAO classes for information as to how they are currently implemented.
