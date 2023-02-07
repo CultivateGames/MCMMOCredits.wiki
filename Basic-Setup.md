@@ -4,7 +4,7 @@ Complete the following steps to install MCMMOCredits:
 * Customize the configuration files. There is a lot of available customization for menus/messages, as well as database configuration. This is covered in the Configuration section.
 * Assign basic permissions so users can interact with the plugin.
 ***
-#### Suggested Permissions Setup
+# Suggested Permissions Setup
 * **All Users:** mcmmocredits.balance.self, mcmmocredits.balance.other, mcmmocredits.redeem.self, mcmmocredits.menu.main, mcmmocredits.menu.redeem
 * **Administrators:** mcmmocredits.modify.self, mcmmocredits.modify.other, mcmmocredits.redeem.other, mcmmocredits.admin.reload
 ***
