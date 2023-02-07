@@ -19,7 +19,7 @@ All messages are able to parse external PlaceholderAPI placeholders. They will b
 | ```%mcmmocredits_redeemed%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user has redeemed. |
 | ```%mcmmocredits_username%``` | PlaceholderAPI | Returns the username stored for a User. |
 | ```%mcmmocredits_uuid%``` | PlaceholderAPI | Returns the UUID stored for a User. |
-## Command Placeholders
+# Command Placeholders
 In commands, there are a specific subset of placeholders also available for command failures. These are below.
 | Name | Type | Description |
 | --- | --- | -- |
@@ -34,7 +34,7 @@ In commands, there are a specific subset of placeholders also available for comm
 | ```<max>``` | Command Caption | Maximum acceptable number in argument-parse-failure-number message. |
 | ```<stringMode>``` | Command Caption | String mode used in argument-parse-failure-string message. |
 | ```<acceptableValues>``` | Command Caption | List of acceptable values used in argument-parse-failure-enum |
-#### Argument Parsing Placeholder
+## Argument Parsing Placeholder
 The `<argument_error>` placeholder will output the message configured in config.yml that matches the relevant argument parsing failure. For example, if a flag is duplicated within a command, the "argument-parsing" message is sent to the User, with the `<argument_error>` placeholder replaced with the message located at `argument-parse-failure-flag-duplicate-flag` in the config.
 
 ```yml
