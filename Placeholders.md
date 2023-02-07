@@ -34,7 +34,7 @@ In commands, there are a specific subset of placeholders also available for comm
 | ```<max>``` | Command Caption | Maximum acceptable number in argument-parse-failure-number message. |
 | ```<stringMode>``` | Command Caption | String mode used in argument-parse-failure-string message. |
 | ```<acceptableValues>``` | Command Caption | List of acceptable values used in argument-parse-failure-enum |
-## Argument Parsing Placeholder
+# Argument Parsing Placeholder
 The `<argument_error>` placeholder will output the message configured in config.yml that matches the relevant argument parsing failure. For example, if a flag is duplicated within a command, the "argument-parsing" message is sent to the User, with the `<argument_error>` placeholder replaced with the message located at `argument-parse-failure-flag-duplicate-flag` in the config.
 
 ```yml
