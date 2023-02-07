@@ -61,8 +61,8 @@ title | Title of the inventory
 slot | Number of slots in the menu (9, 18, 27, 36, 45, or 54)
 fill | Whether to fill empty spots in menu with filler item stacks
 navigation | Whether to add a navigation button in menu
-fill | Customizes the filler item (only shows if enabled)
-navigation | Customizes the navigation item (only shows if enabled)
+items.fill | Customizes the filler item (only shows if enabled)
+items.navigation | Customizes the navigation item (only shows if enabled)
 main.config | Customizes item that takes you to Edit Config GUI
 main.redemption | Customizes item that takes you to Redemption GUI
 config.messages | Customizes item that shows in Edit Config GUI for editable messages
