@@ -1,5 +1,3 @@
-**WIP**
-
 All messages are able to parse external PlaceholderAPI placeholders. They will be parsed for the recipient of the message. Below is a table of provided placeholders.
 | Name | Type | Description |
 | --- | --- | -- |
@@ -14,6 +12,9 @@ All messages are able to parse external PlaceholderAPI placeholders. They will b
 | ```<skill>``` | Internal | Name of affected mcMMO skill, formatted. Ex. Acrobatics. |
 | ```<cap>``` | Internal | Level cap of affected mcMMO skill. |
 | ```<amount>``` | Internal | Amount of credits used within a transaction. Works for modify or redeem commands. |
+| ```<setting>``` | Internal | Path of config setting being modified in edit-config and edit-config-prompt messages. |
+| ```<change>``` | Internal | Value of config modification in edit-config message. |
+| ```<amount>``` | Internal | Amount of credits used within a transaction. Works for modify or redeem commands. |
 | ```%mcmmocredits_credits%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user currently has. |
 | ```%mcmmocredits_redeemed%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user has redeemed. |
 | ```%mcmmocredits_username%``` | PlaceholderAPI | Returns the username stored for a User. |
@@ -27,8 +28,14 @@ In commands, there are a specific subset of placeholders also available for comm
 | ```<permission>``` | Command Caption | Provides the required permission in the "no-permission" message. |
 | ```<command_context>``` | Command Caption | Attempts to provide the command context in the "command-execution" message. Likely to be removed. |
 | ```<argument_error>``` | Command Caption | See below |
+| ```<input>``` | Command Caption | Command input used in multiple command argument parse failure messages. |
+| ```<flag>``` | Command Caption | Available when a command flag is involved in the error. Example: argument-parse-failure-flag-duplicate-flag |
+| ```<min>``` | Command Caption | Minimum acceptable number in argument-parse-failure-number message. |
+| ```<max>``` | Command Caption | Maximum acceptable number in argument-parse-failure-number message. |
+| ```<stringMode>``` | Command Caption | String mode used in argument-parse-failure-string message. |
+| ```<acceptableValues>``` | Command Caption | List of acceptable values used in argument-parse-failure-enum |
 #### Argument Parsing Placeholder
-The <argument_error> placeholder will output the message configured in config.yml that matches the relevant argument parsing failure. For example, if a flag is duplicated within a command, the "argument-parsing" message is sent to the User, with the <argument_error> placeholder replaced with the message located at `argument-parse-failure-flag-duplicate-flag` in the config.
+The `<argument_error>` placeholder will output the message configured in config.yml that matches the relevant argument parsing failure. For example, if a flag is duplicated within a command, the "argument-parsing" message is sent to the User, with the `<argument_error>` placeholder replaced with the message located at `argument-parse-failure-flag-duplicate-flag` in the config.
 
 ```yml
 argument-parse-failure-flag-duplicate-flag: Duplicate flag <flag>
