@@ -14,3 +14,7 @@ settings:
 
 # Adding Database Types
 PRs are welcome for additional database types. Refer to example Database classes [here.](https://github.com/CultivateGames/MCMMOCredits/tree/master/src/main/java/games/cultivate/mcmmocredits/database/types)
+
+```java
+TODO: stubs
+```
