@@ -1,6 +1,7 @@
 **config.yml** is responsible for all plugin messages and settings.
+* All messages support [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html) and PlaceholderAPI parsing.
 * Messages and some settings can be reloaded using **/credits reload**.
-* All messages support [MiniMessage](https://docs.adventure.kyori.net/minimessage/index.html) and PlaceholderAPI parsing. 
+* Converter and Database settings cannot be reloaded.
 ### Messages
 ```yml
 # Prefix for all plugin messages.
