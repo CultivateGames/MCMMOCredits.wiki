@@ -1,12 +1,9 @@
-The plugin can currently store player data using 2 database types: SQLite, and MySQL. The database is managed through config.yml in the Settings section.
+The plugin can currently store player data using 3 database types: SQLITE, H2 or MYSQL. The database is managed through config.yml in the Settings section.
 ```yml
 settings:
-  add-user-message: true
-  database-type: SQLITE
-  debug: 'true'
-  send-login-message: 'true'
-  user-tab-complete: true
-  mysql:
+  //...other settings...
+  database:
+    type: SQLITE
     host: 127.0.0.1
     name: database
     user: root
@@ -16,4 +13,4 @@ settings:
 ```
 
 # Adding Database Types
-PRs are welcome for additional database types. You can refer to the DAOProvider and UserDAO classes for information as to how they are currently implemented.
+PRs are welcome for additional database types. Refer to example Database classes [here.](https://github.com/CultivateGames/MCMMOCredits/tree/master/src/main/java/games/cultivate/mcmmocredits/database/types)
