@@ -15,6 +15,7 @@ All messages are able to parse external PlaceholderAPI placeholders. They will b
 | ```<setting>``` | Internal | Path of config setting being modified in edit-config and edit-config-prompt messages. |
 | ```<change>``` | Internal | Value of config modification in edit-config message. |
 | ```<amount>``` | Internal | Amount of credits used within a transaction. Works for modify or redeem commands. |
+| ```<rank>``` | Internal | Rank on the MCMMOCredits leaderboard. Only usable in the "leaderboard-entry" message. |
 | ```%mcmmocredits_credits%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user currently has. |
 | ```%mcmmocredits_redeemed%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user has redeemed. |
 | ```%mcmmocredits_username%``` | PlaceholderAPI | Returns the username stored for a User. |
