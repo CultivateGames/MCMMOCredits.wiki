@@ -6,6 +6,7 @@
 ## Main Menu
 * Command: /credits menu main
 * The "redeem" and "config" items are meant to navigate to /credits menu redeem and /credits menu config. While their commands can be changed, it is not suggested to do so.
+* In the Main Menu, if a user does not have permission for the underlying menu, the item is hidden. The default configuration may look strange due to this.
 ```yml
 # Menu type
 main:
@@ -76,6 +77,7 @@ main:
 ## Config Menu
 * Command: /credits menu config
 * The "messages" and "settings" items will ignore the name and slot options. These are auto-generated via the node path of the option being changed.
+* When an option is clicked in the menu, it will allow the user to edit the config option indicated in the item's name. Raw input will be saved to the config. Validity of the output is not checked, and editing via file is the preferred method.
 ```yml
 # Menu type
 config:
@@ -132,15 +134,20 @@ config:
       command: credits menu main
 ```
 ## Redeem Menu
-TODO
+* Command: /credits menu redeem
+* Each item is mapped to a MCMMO skill. Left clicking the button will allow you to redeem credits into the skill via chat.
 ```yml
+# Menu type
 redeem:
+  # Menu Properties
   title: <dark_gray>Redeem Your Credits...
   slots: 45
   fill: false
   navigation: false
   items:
+    # Item mapped to Repair MCMMO skill. If clicked, a user will redeem credits into the Repair skill.
     repair:
+      # Item properties
       name: <yellow>Repair
       lore:
       - <yellow><sender>, click here to redeem!
