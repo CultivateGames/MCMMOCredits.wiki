@@ -1,8 +1,0 @@
-## [Setup](https://github.com/CultivateGames/MCMMOCredits/wiki)
-## [Commands](https://github.com/CultivateGames/MCMMOCredits/wiki/Commands)
-## [Permissions](https://github.com/CultivateGames/MCMMOCredits/wiki/Commands#permissions)
-## [config.yml](https://github.com/CultivateGames/MCMMOCredits/wiki/config.yml)
-## [menus.yml](https://github.com/CultivateGames/MCMMOCredits/wiki/config.yml)
-## [Storage](https://github.com/CultivateGames/MCMMOCredits/wiki/Storage)
-## [Placeholders](https://github.com/CultivateGames/MCMMOCredits/wiki/Placeholders)
-## [Data Converters](https://github.com/CultivateGames/MCMMOCredits/wiki/DataConverters)
