@@ -5,7 +5,7 @@ Complete the following steps to install MCMMOCredits:
 * Assign basic permissions so users can interact with the plugin. By default, users can do nothing.
 ***
 # Suggested Permissions Setup
-* **All Users:** mcmmocredits.balance.self, mcmmocredits.balance.other, mcmmocredits.redeem.self, mcmmocredits.menu.main, mcmmocredits.menu.redeem
+* **All Users:** mcmmocredits.balance.self, mcmmocredits.balance.other, mcmmocredits.redeem.self, mcmmocredits.menu, mcmmocredits.menu.main, mcmmocredits.menu.redeem
 * **Administrators:** mcmmocredits.modify.self, mcmmocredits.modify.other, mcmmocredits.redeem.other, mcmmocredits.admin.reload, mcmmocredits.menu.config
 ***
 
