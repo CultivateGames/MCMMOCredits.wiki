@@ -25,7 +25,7 @@ Maven:
 ```
 ## UserService
 The UserService is exposed via API. You can modify Users via the service directly.
-``java
+```java
 TODO: method stubs
 ```
 
@@ -33,14 +33,14 @@ TODO: method stubs
 You can also call events created by the plugin if you do not want to directly modify Users.
 
 Developers can call a credit transaction (add/set/take credits) via the [CreditTransactionEvent](https://github.com/CultivateGames/MCMMOCredits/blob/master/src/main/java/games/cultivate/mcmmocredits/events/CreditTransactionEvent.java). An example (from MCMMOCreditsExample):
-``java
+```java
 TODO: method stubs
 ```
 
 Developers can call a credit redemption (take credits, add them to MCMMO skill) via [CreditRedemptionEvent](https://github.com/CultivateGames/MCMMOCredits/blob/master/src/main/java/games/cultivate/mcmmocredits/events/CreditRedemptionEvent.java). Below is a simple example where 10 credits are silently redeemed into the Herbalism skill for the user automatically on join.
 
 If you need to call this event, MCMMO will have to be available as a dependency to the plugin in order to pass in the skill.
-``java
+```java
 TODO: method stubs
 ```
 You can see how the plugin calls these events in the [Listeners](https://github.com/CultivateGames/MCMMOCredits/blob/master/src/main/java/games/cultivate/mcmmocredits/util/Listeners.java) class.
