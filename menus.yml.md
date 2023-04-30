@@ -1,106 +1,44 @@
 **menus.yml** is responsible for all menu configuration. 
-* Config sections are broken down by menu type (config, main, redeem).
-* All options can be reloaded via /credits reload.
-* All name and lore options are parsed the same as plugin messages.
-
-#### Config Menu 
+* Config sections are broken down by menu type (config, main, redeem). 
+* Each menu has customizable menu properties and items. 
+* All options can be reloaded via /credits reload. All item names and lores support full message parsing. 
+* Placeholders within names and lores will update every 20 ticks. Inventory titles do not update.
+## Main Menu
+* Command: /credits menu main
+* The "redeem" and "config" items are meant to navigate to /credits menu redeem and /credits menu config. While their commands can be changed, it is not suggested to do so.
 ```yml
 # Menu type
-config:
-  #Inventory title of the menu. Does not update.
-  title: <dark_gray>Edit Your Configuration...
-  # Menu size
+main:
+  # Inventory title of the menu. Does not update.
+  title: <#ff253c><bold>MCMMO Credits
+  # Menu size. Must be divisible by 9 (9, 18, 27, 36, 45, 54)
   slots: 54
   # If the menu has a filler/border item. Configured using "items.fill".
   fill: false
   # If the menu has a navigation item. Configured using "items.navigation".
   navigation: false
-  # All menu items
+  # Items section
   items:
-    # Item shown for each setting that can be changed via menu.
-    settings:
-      # Name of the item. Not used in this case.
-      name: ''
+    redeem:
+      # Name of the item.
+      name: <green>Redeem MCMMO Credits!
       # Lore of the item. Supports multiple lines.
       lore:
-      - <gray>Click here to edit this config option!
-      # Slot of the item. Not used in this case.
-      slot: -1
-      # Material type of the item.
-      material: REDSTONE
-      # Amount of the item stack.
+      - <gray>Left Click to redeem Credits!
+      # Slot of the item. Must be less than the size of the menu. 0 based.
+      slot: 15
+      # Type of the item.
+      material: EMERALD
+      # amount of the item stack.
       amount: 1
       # Base64 texture string of the item. If this is used, a skull will attempt to be parsed regardless of material option.
       texture: ''
       # if the item should glow via hidden enchantment.
       glow: false
-    navigation:
-      name: <red>Previous Menu
-      lore:
-      - <gray>Left Click to go back!
-      slot: 49
-      material: COMPASS
-      amount: 1
-      texture: ''
-      glow: false
-      command: credits menu main
-    messages:
-      name: ''
-      lore:
-      - <gray>Click here to edit this config option!
-      slot: -1
-      material: WRITABLE_BOOK
-      amount: 1
-      texture: ''
-      glow: false
-    fill:
-      name: ''
-      lore: []
-      slot: 0
-      material: BLACK_STAINED_GLASS_PANE
-      amount: 1
-      texture: ''
-      glow: false
-```
-
-
-```yml
-
-main:
-  title: <#ff253c><bold>MCMMO Credits
-  slots: 54
-  fill: false
-  navigation: false
-  items:
-    navigation:
-      name: <red>Previous Menu
-      lore:
-      - <gray>Left Click to go back!
-      slot: 40
-      material: COMPASS
-      amount: 1
-      texture: ''
-      glow: false
-      command: credits menu main
-    redeem:
-      name: <green>Redeem MCMMO Credits!
-      lore:
-      - <gray>Left Click to redeem Credits!
-      slot: 15
-      material: EMERALD
-      amount: 1
-      texture: ''
-      glow: false
+      # Command to use for navigation.
       command: credits menu redeem
-    fill:
-      name: ''
-      lore: []
-      slot: 0
-      material: BLACK_STAINED_GLASS_PANE
-      amount: 1
-      texture: ''
-      glow: false
     config:
+      # Item properties
       name: <#FF253C>Edit Config
       lore:
       - <gray>Left Click to edit config!
@@ -109,7 +47,93 @@ main:
       amount: 1
       texture: ''
       glow: false
+      # Command to use for navigation.
       command: credits menu config
+    # Item shown for filler/border items if enabled.
+    fill:
+      # Item properties
+      name: ''
+      lore: []
+      slot: 0
+      material: BLACK_STAINED_GLASS_PANE
+      amount: 1
+      texture: ''
+      glow: false
+    # Item shown for navigation if enabled.
+    navigation:
+      # Item properties
+      name: <red>Previous Menu
+      lore:
+      - <gray>Left Click to go back!
+      slot: 49
+      material: COMPASS
+      amount: 1
+      texture: ''
+      glow: false
+      # Command to use for navigation.
+      command: credits menu main
+```
+## Config Menu
+* Command: /credits menu config
+* The "messages" and "settings" items will ignore the name and slot options. These are auto-generated via the node path of the option being changed.
+```yml
+# Menu type
+config:
+  # Menu Properties
+  title: <dark_gray>Edit Your Configuration...
+  slots: 54
+  fill: false
+  navigation: false
+  items:
+    # Item shown for each setting that can be changed via menu.
+    settings:
+      # Item Properties. Name and slot are ignored here.
+      name: ''
+      lore:
+      - <gray>Click here to edit this config option!
+      slot: -1
+      material: REDSTONE
+      amount: 1
+      texture: ''
+      glow: false
+    # Item shown for each message that can be changed via menu.
+    messages:
+      # Item properties. Name and slot are ignored here.
+      name: ''
+      lore:
+      - <gray>Click here to edit this config option!
+      slot: -1
+      material: WRITABLE_BOOK
+      amount: 1
+      texture: ''
+      glow: false
+    # Item shown for filler/border items if enabled.
+    fill:
+      # Item properties
+      name: ''
+      lore: []
+      slot: 0
+      material: BLACK_STAINED_GLASS_PANE
+      amount: 1
+      texture: ''
+      glow: false
+    # Item shown for navigation if enabled.
+    navigation:
+      # Item properties
+      name: <red>Previous Menu
+      lore:
+      - <gray>Left Click to go back!
+      slot: 49
+      material: COMPASS
+      amount: 1
+      texture: ''
+      glow: false
+      # Command to use for navigation.
+      command: credits menu main
+```
+## Redeem Menu
+TODO
+```yml
 redeem:
   title: <dark_gray>Redeem Your Credits...
   slots: 45
@@ -179,14 +203,6 @@ redeem:
       amount: 1
       texture: ''
       glow: false
-    fill:
-      name: ''
-      lore: []
-      slot: 0
-      material: BLACK_STAINED_GLASS_PANE
-      amount: 1
-      texture: ''
-      glow: false
     acrobatics:
       name: <yellow>Acrobatics
       lore:
@@ -205,16 +221,6 @@ redeem:
       amount: 1
       texture: ''
       glow: false
-    navigation:
-      name: <red>Previous Menu
-      lore:
-      - <gray>Left Click to go back!
-      slot: 40
-      material: COMPASS
-      amount: 1
-      texture: ''
-      glow: false
-      command: credits menu main
     excavation:
       name: <yellow>Excavation
       lore:
@@ -248,6 +254,24 @@ redeem:
       - <yellow><sender>, click here to redeem!
       slot: 23
       material: LEAD
+      amount: 1
+      texture: ''
+      glow: false
+    navigation:
+      name: <red>Previous Menu
+      lore:
+      - <gray>Left Click to go back!
+      slot: 40
+      material: COMPASS
+      amount: 1
+      texture: ''
+      glow: false
+      command: credits menu main
+    fill:
+      name: ''
+      lore: []
+      slot: 0
+      material: BLACK_STAINED_GLASS_PANE
       amount: 1
       texture: ''
       glow: false
