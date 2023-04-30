@@ -1,10 +1,10 @@
 ```<> = required argument, [] = optional argument```
-* **/credits balance [player]:** Allows user to check credit balance and amount of credits redeemed of themselves or another user.
-* **/credits redeem <skill> <amount> [player] [--s]:** Allows user to redeem credits for MCMMO Skill levels. Usable on themselves or another user.
-* **/credits menu [main|config|redeem]:** Allows a user to open a menu. If no argument is provided, the Main Menu will open.
-* **/credits add|set|take <amount> [player] [--s]:** Allows user to modify credit balance of themselves or another user.
-* **/credits reload:** Allows reloading of configuration files. Does not apply Database or Data Converter options, these require a server restart.
-* **/credits top <page>:** Shows users who have the most credits. Configurable, and disabled by default due to it's "competitive" nature.
+* **```/credits balance [player]```** - Allows user to check credit balance and amount of credits redeemed of themselves or another user.
+* **```/credits redeem <skill> <amount> [player] [--s]```** - Allows user to redeem credits for MCMMO Skill levels. Usable on themselves or another user.
+* **```/credits menu [main|config|redeem]```** - Allows a user to open a menu. If no argument is provided, the Main Menu will open.
+* **```/credits add|set|take <amount> [player] [--s]```** - Allows user to modify credit balance of themselves or another user.
+* **```/credits reload```** - Allows reloading of configuration files. Does not apply Database or Data Converter options, these require a server restart.
+* **```/credits top <page>```** - Shows users who have the most credits. Configurable, and disabled by default due to it's "competitive" nature.
 
 Adding ```--s``` to the end of a command will make it silent where eligible, meaning only the sender of the command will receive feedback from execution. The recipient/target of the command will not see any messaging when this flag is used. It requires no additional permission.
 
