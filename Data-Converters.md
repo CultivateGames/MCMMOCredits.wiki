@@ -6,7 +6,7 @@ Since 0.3.7, users are able to import user data into the plugin. We currently su
 * External MorphRedeem player data (.yml only) -> SQLITE, H2, MYSQL (EXTERNAL_MORPH)
 * External GuiRedeemMCMMO player data (.yml only) -> SQLITE, H2, MYSQL (EXTERNAL_GRM)
 
-This conversion is controlled by the config.yml section, "converters":
+This conversion is controlled by the config.yml section, "converter":
 ```yml
 # Data Converter settings.
 converter:
@@ -54,7 +54,7 @@ First, ensure that your source data is prepared.
 4. If the data source is internal, configure "converter" -> "internal" -> "properties" to match your previous database settings.
 5. Ensure the destination database has been configured in config.yml -> "settings" -> "database". This will be the destination for all converted data.
 6. Conversion can now run. Start the server and watch console. You will see logged messages relating to conversion. It will indicate if conversion was successful.
-7. Once conversion is complete, the server will proceed to startup. Stop the server again, and check the data that has been added properly to the destination database.
+7. Once conversion is complete, the server will proceed to startup. Stop the server again, and check the data that has been added properly to the destination database. Data Converters do run basic verification, but checking manually is also highly recommended.
 8. If the data is correct, then you are almost done! Go back into config.yml and set "converter", "enabled" to false. This is to ensure conversion is not ran again.
 9. If the data is incorrect, verify you have setup conversion correctly. If there is an error in console, investigate it. A database connection may be incorrect, or files may be missing depending on conversion type. If conversion is still not working, feel free to file a GitHub issue. Set "converter", "enabled" to false and use user data from your backup in the meantime.
 
