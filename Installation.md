@@ -12,4 +12,4 @@ It is possible that earlier versions of Minecraft will work. This is untested an
 1. Install all required dependencies.
 2. Install the plugin. Start the server once and let configurations generate. Configuration files and database.db should be in the plugin's directory.
 3. Customize the configuration files as needed. More info on this is available [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/Configuration)
-4. Assign permissions to users to allow interaction with the plugin. More info on this is available [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/Permissions)
+4. Assign permissions to users to allow interaction with the plugin. More info on this is available [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/Commands)
