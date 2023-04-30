@@ -115,9 +115,13 @@ settings:
     password: passw0rd+
     port: 3306
     ssl: true
+#Data Converter settings.
 converter:
+  # If the converter is enabled. Should be disabled after running once to avoid running the converter multiple times.
   enabled: false
+  # Converter type. Available types: INTERNAL_SQLITE, INTERNAL_H2, INTERNAL_MYSQL, EXTERNAL_MORPH, EXTERNAL_GRM, EXTERNAL_CSV
   type: INTERNAL_SQLITE
+  # Internal Conversion Database Properties. Ignored if type is not INTERNAL_MYSQL.
   internal:
     properties:
       type: SQLITE
