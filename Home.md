@@ -1,5 +1,3 @@
-MCMMO Credits is a modern take on the traditional mcMMO Credits plugin.
-
 In order to use this plugin, you may need to install the following:
 - [Java 17](https://adoptium.net/temurin/releases/)
 - [1.19+ Paper](https://papermc.io/downloads)
