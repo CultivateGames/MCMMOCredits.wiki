@@ -3,5 +3,5 @@
 ### Commands
 
 ### Configurations
-* config.yml
-* menus.yml
+config.yml
+menus.yml
