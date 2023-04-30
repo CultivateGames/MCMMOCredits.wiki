@@ -5,4 +5,4 @@
 ## [menus.yml](https://github.com/CultivateGames/MCMMOCredits/wiki/config.yml)
 ## [Storage](https://github.com/CultivateGames/MCMMOCredits/wiki/Storage)
 ## [Placeholders](https://github.com/CultivateGames/MCMMOCredits/wiki/Placeholders)
-## [Converters](https://github.com/CultivateGames/MCMMOCredits/wiki/Converters)
+## [Data Converters](https://github.com/CultivateGames/MCMMOCredits/wiki/DataConverters)
