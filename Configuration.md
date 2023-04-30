@@ -90,15 +90,25 @@ reload: <green>The configuration file has been reloaded.
 ##### Settings (config.yml)
 ```yml
 settings:
+  # If a message should be sent to console when a user is added to the database.
   add-user-message: true
+  # If bstats is enabled.
   bstats-metrics-enabled: true
+  # If debug is enabled. Currently limited in capability.
   debug: false
-  leaderboard-enabled: true
+  # If the leaderboard via /credits top is enabled.
+  leaderboard-enabled: false
+  # Page size of the leaderboard.
   leaderboard-page-size: 10
+  # If the plugin should send a login message to the user on join.
   send-login-message: true
+  # If tab completion of players should be used. Server must be restarted to apply changes.
   user-tab-complete: true
+  # Database settings. If type is not MySQL, all other options are ignored.
   database:
+    # Database type. Options: SQLITE, H2, MYSQL
     type: SQLITE
+    # MYSQL connection properties
     host: 127.0.0.1
     name: database
     user: root
