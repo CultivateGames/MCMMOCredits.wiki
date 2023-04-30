@@ -15,9 +15,9 @@ No permissions are assigned by default.
 * **mcmmocredits.redeem.self**: allows use of /credits redeem <skill> <amount>.
 * **mcmmocredits.redeem.other**: allows use of /credits redeem <skill> <amount> [player] [--s].
 * **mcmmocredits.menu**: required for any menu usage.
-* **mcmmocredits.menu.main**: allows use of /credits menu main. Must be used in conjunction with "mcmmocredits.menu".
-* **mcmmocredits.menu.config**: allows use of /credits menu config. Must be used in conjunction with "mcmmocredits.menu".
-* **mcmmocredits.menu.redeem**: allows use of /credits menu redeem. Must be used in conjunction with "mcmmocredits.menu".
+* **mcmmocredits.menu.main**: allows use of /credits menu main. "mcmmocredits.menu" is also required.
+* **mcmmocredits.menu.config**: allows use of /credits menu config. "mcmmocredits.menu" is also required.
+* **mcmmocredits.menu.redeem**: allows use of /credits menu redeem. "mcmmocredits.menu" is also required.
 * **mcmmocredits.modify.self**: allows use of /credits add|set|take <amount>.
 * **mcmmocredits.modify.other**: allows use of /credits add|set|take <amount> [player] [--s].
 * **mcmmocredits.leaderboard**: allows use of /credits top <page>.
