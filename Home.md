@@ -1,11 +1,6 @@
 Documentation last updated: v0.3.9 (WIP).
 
-In order to use this plugin, you may need the following dependencies for your Minecraft server:
-- [Java 17](https://adoptium.net/temurin/releases/)
-- [1.19+ Paper](https://papermc.io/downloads)
-- [mcMMO](https://github.com/mcMMO-Dev/mcMMO)
-- [LuckPerms](https://github.com/LuckPerms/LuckPerms) or another permissions plugin.
-- [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) (Optional)
+In order to use this plugin, you may need the following dependencies for your Minecraft server: [Java 17](https://adoptium.net/temurin/releases/), [1.19+ Paper](https://papermc.io/downloads), [mcMMO](https://github.com/mcMMO-Dev/mcMMO), [LuckPerms](https://github.com/LuckPerms/LuckPerms) or another permissions plugin, [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) (Optional).
 
 It is possible that earlier versions of Minecraft will work with this plugin. Spigot will not work. Earlier versions are not officially supported.
 
