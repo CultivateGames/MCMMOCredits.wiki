@@ -1,4 +1,4 @@
-Documentation last updated: v0.4.4 (WIP).
+Documentation last updated: v0.4.4 (up to date!)
 
 In order to use this plugin, your server may need the following dependencies: [Java 17](https://adoptium.net/temurin/releases/), [1.19+ Paper](https://papermc.io/downloads), [mcMMO](https://github.com/mcMMO-Dev/mcMMO), [LuckPerms](https://github.com/LuckPerms/LuckPerms) or another permissions plugin, [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) (Optional).
 
