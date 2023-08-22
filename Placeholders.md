@@ -24,6 +24,7 @@ All messages are able to parse external PlaceholderAPI placeholders. They will b
 | ```%mcmmocredits_redeemed%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user has redeemed. |
 | ```%mcmmocredits_username%``` | PlaceholderAPI | Returns the username stored for a User. |
 | ```%mcmmocredits_uuid%``` | PlaceholderAPI | Returns the UUID stored for a User. |
+| ```%mcmmocredits_cached%``` | PlaceholderAPI | Returns if the user is currently cached. |
 # Command Placeholders
 In commands, there are a specific subset of placeholders also available for command failures. These are below.
 | Name | Type | Description |
