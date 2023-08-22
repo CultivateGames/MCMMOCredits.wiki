@@ -7,8 +7,8 @@ It is possible that earlier versions of Minecraft will work with this plugin. Sp
 # Directions
 1. Install all required dependencies.
 2. Install the plugin. Start the server once. In the plugin's directory, you will see a flat-file database, config.yml and menu.yml.
-3. Stop the server and customize the configuration files as needed. More info on this is available [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/3.-Configurations)
-4. Assign permissions to users to allow interaction with the plugin. More info on this is available [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/2.-Commands)
+3. Stop the server and customize the configuration files as needed. More info on this is available [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/Configurations)
+4. Assign permissions to users to allow interaction with the plugin. More info on this is available [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/Commands)
 5. Users can now use the plugin! 
 
-If you need to convert data from another "MCMMO Credits plugin", info about that can be found [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/4.-Data-Conversion) Note: This is an experimental feature!
+If you need to convert data from another "MCMMO Credits plugin", info about that can be found [here.](https://github.com/CultivateGames/MCMMOCredits/wiki/Data-Conversion) Note: This is an experimental feature!
