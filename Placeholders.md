@@ -16,9 +16,6 @@ All messages are able to parse external PlaceholderAPI placeholders. They will b
 | ```<skill>``` | Internal | Name of affected mcMMO skill, formatted. Ex. Acrobatics. |
 | ```<cap>``` | Internal | Level cap of affected mcMMO skill. |
 | ```<amount>``` | Internal | Amount of credits used within a transaction. Works for modify or redeem commands. |
-| ```<setting>``` | Internal | Path of config setting being modified in edit-config and edit-config-prompt messages. |
-| ```<change>``` | Internal | Value of config modification in edit-config message. |
-| ```<amount>``` | Internal | Amount of credits used within a transaction. Works for modify or redeem commands. |
 | ```<rank>``` | Internal | Rank on the MCMMOCredits leaderboard. Only usable in the "leaderboard-entry" message. |
 | ```%mcmmocredits_credits%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user currently has. |
 | ```%mcmmocredits_redeemed%``` | PlaceholderAPI | Returns the amount of mcMMO Credits a user has redeemed. |
